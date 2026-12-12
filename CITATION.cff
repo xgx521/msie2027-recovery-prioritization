@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this code or the processed results, please cite the paper and this repository."
+title: "MSIE 2027 reproducibility package: Cascade Disruption and Recovery Prioritization in Global Supply Chains"
+version: "1.0.0"
+date-released: "2026-12-12"
+license: MIT
+doi: "10.5281/zenodo.XXXXXXX"
+repository-code: "https://github.com/XXXXX/msie2027-recovery-prioritization"
+authors:
+  - family-names: Xu
+    given-names: Guangxun
+  - family-names: Li
+    given-names: Jichao
+  - family-names: Li
+    given-names: Minghao
+  - family-names: Sun
+    given-names: Jianbin
+preferred-citation:
+  type: conference-paper
+  title: "Cascade Disruption and Recovery Prioritization in Global Supply Chains: A Cost–Resilience Trade-off"
+  authors:
+    - family-names: Xu
+      given-names: Guangxun
+    - family-names: Li
+      given-names: Jichao
+    - family-names: Li
+      given-names: Minghao
+    - family-names: Sun
+      given-names: Jianbin
+  year: 2027
+  collection-title: "Proceedings of MSIE 2027"
